@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My First Page</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      width: 100vw;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 0;
+      padding: 0;
+    }
+    
+    #lottie-container {
+      width: 80vw;
+      height: 80vh;
+      overflow: hidden;
+    }
+  </style>
+</head>
+<body style="background-color:#FFB43A">
+
+  <div id="lottie-container"></div>
+  <script>
+    lottie.loadAnimation({
+      container: document.getElementById('lottie-container'),
+      renderer: 'svg', // or 'canvas'
+      loop: false,
+      autoplay: true,
+      path: 'Scene-1 (5).json' // Replace with your Lottie JSON file path
+    });
+  </script>
+</body>
+</html>
